@@ -21,31 +21,25 @@
 `es_host: localhost
 es_port: 9201
 name: My Example Alert
-
 type: any
 index: logstash-*
 timeframe:
   hours: 1
-
 filter:
 - query:
     query_string:
       query: "Name:foo AND Surname:bar"
-
 alert:
 - "elastalert_hive_alerter.hive_alerter.HiveAlerter"
-
 hive_alert_config:
    type: ''
    source: 'elastalert'
    description: 'The following user "{match[Name]}" "{match[Surname]}" accessed a restricted resource.'
-
    severity: 1
    tags: ['tag2', 'tag1']
    tlp: 2
    status: 'New'
    follow: True
-
 hive_observable_data_mapping:
   - other: "{match[Name]}"
   - other: "{match[Surname]}"
