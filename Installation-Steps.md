@@ -7,13 +7,13 @@
 4. Install the pip package.
 `pip install elastalert_hive_alerter-master.zip`
 5. Add your TheHive connection details to the ElastAlert configuration file `/etc/elastalert.yaml` or wherever your file is located.
+ 
+> hive_connection:
+>   hive_host: http://localhost
+>   hive_port: 9000
+>   hive_username: admin
+>   hive_password: 123456
 
-`hive_connection:
-  hive_host: http://localhost
-  hive_port: 9000
-  hive_username: admin
-  hive_password: 123456
-`
 
 
 6. Configure your first alert. See below an example.
