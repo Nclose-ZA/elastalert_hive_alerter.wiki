@@ -14,4 +14,4 @@
        hive_username: admin  
        hive_password: 123456
 
-6. Configure your rule to send a alert to TheHive, see example below.
+6. Configure your rule to send a alert to TheHive.
